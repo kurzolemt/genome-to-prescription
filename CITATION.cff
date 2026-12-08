@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, the rules or the derived data, please cite it as below."
+title: "Genome to Prescription: code, rules and data for a genotype-guided decision support concept for beta-lactam therapy in E. coli bloodstream infection"
+type: software
+version: "1.0"
+date-released: "2026-12-08"
+authors:
+  - family-names: Ezekaka
+    given-names: Chetachi
+  - family-names: Kim
+    given-names: Elin Yuna
+  - family-names: Balanikas
+    given-names: Evangelos
+  - family-names: Khanal
+    given-names: Saurav
+  - family-names: Kurhejja
+    given-names: Zoltan
+license: MIT
+references:
+  - type: article
+    title: "Genotypic resistance determined by whole genome sequencing versus phenotypic resistance in 234 Escherichia coli isolates"
+    authors:
+      - family-names: Vanstokstraeten
+        given-names: R
+    journal: "Scientific Reports"
+    year: 2023
+    volume: 13
+    start: 449
+    doi: 10.1038/s41598-023-27723-z
