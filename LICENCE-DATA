@@ -1,0 +1,13 @@
+
+
+The files are licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt them if you give appropriate credit (see `CITATION.cff`).
+
+The raw files in `data/raw/` keep the licences of their sources, listed in
+`data/raw/README.md`. The isolate data derive from Vanstokstraeten et al.,
+Sci Rep 2023 (doi:10.1038/s41598-023-27723-z, CC BY 4.0), which must be credited
+when the derived data are reused.
+
+The code is under the MIT licence (`LICENSE`).
